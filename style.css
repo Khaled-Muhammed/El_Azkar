@@ -1,0 +1,245 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #b1bbb8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color:#10b981;
+    color: rgb(154, 46, 46);
+    text-align: center;
+    padding: 2rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.section-title {
+    color: #27ae60;
+    border-right: 5px solid #27ae60;
+    padding-right: 15px;
+    margin-top: 40px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 6px rgba(0, 191, 255, 0.281);
+    transition: transform 0.2s;
+    border: 1px solid #eee;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    border-color: #0fa444;
+}
+
+.text {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.count {
+    display: block;           
+    width: fit-content;
+    margin: 10px auto 0;       
+    background-color: #2f8cbe; 
+    color: #00d4ff;            
+    padding: 10px 25px;
+    border-radius: 8px;       
+    font-size: 1.5rem;         
+    font-family: 'Courier New', monospace; 
+    font-weight: bold;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5); 
+    border: 2px solid #3498db;
+}
+
+.card {
+    border-top: 5px solid #3498db; 
+    text-align: center;            
+}
+
+.section-title {
+    color: #3498db;
+    border-right: 5px solid #3498db;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: #777;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 40px 0;
+}
+
+.completed { background-color: #d1fae5 !important; border-color: #10b981 !important; opacity: 0.8; }
+h1{
+    color: #ff7b00;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p{
+    font-size: 55px;;
+        font-weight: 300px;
+
+}
+h4{
+    color: #10b981;
+}
+.top-bar {
+    background: #3e8ec4;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%; /* ضمان عدم خروجها عن الشاشة */
+    box-sizing: border-box; /* عشان الـ padding ميذودش العرض */
+}
+
+.top-bar h2{
+    margin:0;
+    font-size:28px;
+}
+
+.menu-btn{
+    background:#e74c3c;
+    border:none;
+    color:white;
+    font-size:22px;
+    padding:10px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+.menu{
+    position:relative;
+}
+
+.menu-options{
+    display:none;
+    position:absolute;
+    top:50px;
+    right:0;
+    background:white;
+    border-radius:6px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+    padding:10px;
+}
+
+.menu-options button{
+    display:block;
+    width:150px;
+    padding:8px;
+    margin:5px 0;
+    border:none;
+    background:#f1f1f1;
+    cursor:pointer;
+}
+
+.menu-options button:hover{
+    background:#ddd;
+}
+.quran-link{
+    display:block;
+    background:#f39c12;
+    color:white;
+    text-align:center;
+    padding:15px;
+    border-radius:8px;
+    font-size:22px;
+    text-decoration:none;
+    margin:20px 0;
+}
+.navbar {
+    background: #1a242e;
+    padding: 10px; /* تقليل الحواف */
+    display: flex;
+    flex-wrap: wrap; /* عشان العناصر تنزل تحت بعض لو المساحة ضيقة */
+    justify-content: center; /* توسيط العناصر */
+    gap: 10px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    font-size:18px;
+}
+
+.navbar a:hover{
+    color:#f39d12;
+}
+
+.nav-left{
+    display:flex;
+    align-items:center;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+}
+
+.settings{
+    margin-right:10px;
+    font-size:20px;
+    cursor:pointer;
+}
+.lang-buttons{
+    display:flex;
+    gap:10px;
+}
+
+.lang-btn{
+    background:transparent;
+    border:1px solid white;
+    color:white;
+    padding:5px 12px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.lang-btn:hover{
+    background:white;
+    color:#2f4356;
+}
+a{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column; 
+        text-align: center;
+    }
+
+    .nav-right, .nav-left {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    p.text {
+        font-size: 1.1rem !important; 
+
+    .container {
+        padding: 0 10px; 
+    }
+}
+}
